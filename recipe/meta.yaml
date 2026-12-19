@@ -3,7 +3,7 @@
 
 package:
   name: r-bindrcpp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: bindrcpp_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: d23834c6d79c676ce67c4ebe9ffccf597f8e63aa22f373dd0c82a3c432acc3ca
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
